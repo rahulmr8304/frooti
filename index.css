@@ -1,0 +1,312 @@
+
+/* Navbar background color */
+.navbar {
+    background-color: rgb(8, 2, 45);
+}
+/* Logo styling */
+.navbar-brand img {
+    width: 8rem;
+}
+/* Navbar toggler icon color */
+.navbar-toggler-icon {
+    background-color: white;
+}
+/* Navbar link color */
+.navbar a {
+    color: rgb(228, 219, 219);
+}
+/* Change text color on hover */
+.nav-link:hover {
+    color: red !important;
+}
+/* Add a gap between navbar items */
+.navbar-nav .nav-item {
+    margin-right: 2rem; /* Adjust the gap size as needed */
+}
+/* Dropdown styling */
+.navbar .dropdown-menu {
+    background-color: red; /* Set the background color of the dropdown to red */
+}
+/* Dropdown item text color */
+.navbar .dropdown-item {
+    color: white; /* Set the text color of the dropdown items to white */
+}
+/* Change the dropdown item text color on hover */
+.navbar .dropdown-item:hover {
+    color: rgb(8, 2, 45); /* Optionally set a background color on hover */
+    background-color: red;
+}
+.navbar-nav {
+  display: flex;
+  flex-wrap: nowrap; /* Ensure that items stay on the same line */
+  justify-content: space-between; /* Space out items */
+}
+
+@media (max-width: 1024px) {
+  .navbar-nav {
+    flex-wrap: wrap; /* Allow wrapping only if needed */
+    justify-content: flex-start; /* Align items to the left */
+  }
+  
+  .navbar-nav .nav-item {
+    margin-right: .2rem; /* Maintain gap between items */
+  }
+
+  .dropdown-menu {
+    position: absolute; /* Prevent dropdown from disrupting the layout */
+    top: 100%;
+    left: 0;
+  }
+}
+/*-------------------------------------------------------------------------------------------------------------------------------------  */
+.rotating-image {
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%); /* Center the image */
+    transition: transform 0.2s ease-in-out; /* Smooth rotation */
+  }
+  /* Text styling */
+  .text-overlay {
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    color: white;
+    font-size: 70px; /* Larger text size */
+    font-family: 'Meriva Sans', sans-serif;
+    font-weight: bold;
+    z-index: 2;
+  }
+  /* Ensure the container takes up the full height */
+  @media(min-width: 768px){
+    #rotatingImage {
+        width: 200px !important; /* Ensure the image size changes */
+    }
+    .text-overlay {
+        font-size: 70px !important; /* Ensure text size changes */
+    }
+    .eq-height {
+        height: 1000px !important; /* Adjust the container height */
+    }
+  }
+  @media(max-width: 1024px){
+    #rotatingImage{
+        width: 100px;
+    }
+    .text-overlay{
+        font-size: 25px; 
+    }
+    .eq-height{
+        height: 1300px !important;
+    }
+  }
+  @media(max-width: 1440px){
+    .eq-height{
+        height: 1300px !important;
+    }
+  }
+/*-------------------------------------------------------------------------------------------------------------------------------------  */
+
+.custom-text{
+    padding: 5rem;
+}
+.imp-txt {
+    text-align: justify; /* Justify text alignment */
+    font-size: 25px; /* Set font size */
+    word-spacing: -1px;
+    font-family: Arial, sans-serif; /* Set font family */
+    box-sizing: border-box; /* Include padding in width/height calculations */
+}
+  /* Adjust social media icons styling */
+  .socialmedialinks i {
+    font-size: 20px;
+    margin-right: 15px;
+    color: #333;
+  }
+
+/* Style social media links */
+.socialmedialinks {
+    display: flex;
+    gap: 15px; /* Space between icons */
+    margin-top: 20px;
+}
+.socialmedialinks i {
+    color: #0d0c0c; /* Icon color */
+    transition: color 0.3s ease; /* Add hover effect */
+}
+@media(max-width: 768px){
+    .custom-text{
+        padding: 5rem;
+    }
+    .imp-txt {
+        text-align: justify; /* Justify text alignment */
+        font-size: 20px; /* Set font size */
+        word-spacing: -1px;
+        font-family: Arial, sans-serif; /* Set font family */
+        box-sizing: border-box; /* Include padding in width/height calculations */
+    }   
+  }
+  @media(max-width: 475px){
+    .custom-text{
+        padding: 1rem;
+    }
+    .imp-txt {
+        text-align: justify; /* Justify text alignment */
+        font-size: 20px; /* Set font size */
+        word-spacing: -1px;
+        font-family: Arial, sans-serif; /* Set font family */
+        box-sizing: border-box; /* Include padding in width/height calculations */
+    }
+  }
+  @media(min-width: 1024px){
+    .custom-text{
+        padding: 5rem;
+    }
+    .imp-txt {
+        text-align: justify; /* Justify text alignment */
+        font-size: 20px; /* Set font size */
+        word-spacing: -1px;
+        font-family: Arial, sans-serif; /* Set font family */
+        box-sizing: border-box; /* Include padding in width/height calculations */
+    }
+  }
+  @media(min-width: 1440px){
+    .custom-text{
+        padding: 6rem;
+    }
+    .imp-txt {
+        text-align: justify; /* Justify text alignment */
+        font-size: 25px; /* Set font size */
+        word-spacing: -1px;
+        font-family: Arial, sans-serif; /* Set font family */
+        box-sizing: border-box; /* Include padding in width/height calculations */
+    }
+  }
+/* .................................................................................................................................... */
+  /* Add padding for all columns */
+footer .col-4 {
+    padding: 15px;
+}
+
+/* Set links to have no decoration and bold text */
+footer a {
+    text-decoration: none;
+    font-weight: bold;
+    color: black;
+}
+
+/* On hover, underline the link and change the color to red */
+footer a:hover {
+    text-decoration: underline;
+    color: red;
+}
+footer ul {
+    list-style-type: none; /* Removes bullet points */
+    padding-left: 0; /* Removes left padding (optional) */
+}
+
+/* Responsive design */
+@media (max-width: 767px) {
+    footer .col-12 {
+        padding: 10px; /* Adjust padding for smaller screens */
+    }
+    footer .col-md-4 {
+        padding: 15px; /* Adjust padding for medium and large screens */
+    }
+}
+
+/* Adjust social media icons */
+.socialmedia-links i {
+    font-size: 20px;
+    margin-right: 15px;
+    color: black; /* Icon color */
+}
+
+/* Optional: Add some padding around the entire footer for better spacing */
+footer {
+    padding: 40px 0;
+    background-color: #f8f9fa; /* Optional background color */
+}
+
+/* Ensure the footer content is centered on all screens */
+footer .container-fluid {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+/* ...................................................................................................................................... */
+/* Footer alert styling */
+.footer-alert {
+    position: fixed;
+    bottom: 0;
+    left: 0;
+    width: 100%;
+    background-color: #393838; /* Alert background color */
+    color: white; /* Text color */
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 5px 10px;
+    z-index: 1000; /* Ensure it appears above other elements */
+    box-shadow: 0 -2px 5px rgba(0, 0, 0, 0.2);
+    font-family: Arial, sans-serif;
+}
+.footer-alert a{
+    text-decoration: none;
+    color: red;
+}
+
+/* Alert content alignment */
+.alert-content {
+    display: flex;
+    justify-content: space-between;
+    width: 100%;
+    align-items: center;
+}
+
+/* Text styling */
+.alert-text {
+    font-size: 16px;
+}
+
+/* Alert actions (button and close) */
+.alert-actions {
+    display: flex;
+    align-items: center;
+    gap: 10px; /* Space between buttons */
+}
+
+/* Button styling */
+.alert-actions .btn {
+    background-color: red;
+    color: #fdfdfd;
+    border: none;
+    padding: 8px 10px;
+    border-radius: 5px;
+    cursor: pointer;
+    font-size: 12px;
+    width: 100px;
+    height: 30px;
+}
+
+/* Hover effect for buttons */
+.alert-actions .btn:hover {
+    background-color: #ff6347;
+    color: white;
+}
+
+/* Close button styling */
+.close-alert {
+    background: none;
+    border: none;
+    color: white;
+    font-size: 20px;
+    cursor: pointer;
+    font-weight: bold;
+}
+
+/* Hide the alert by default */
+.hidden {
+    display: none;
+}
